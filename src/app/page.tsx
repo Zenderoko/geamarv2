@@ -8,6 +8,7 @@ import ParallaxBand from "@/components/ParallaxBand";
 import Clientes from "@/components/Clientes";
 import Contacto from "@/components/Contacto";
 import Footer from "@/components/Footer";
+import TailwindProbe from "@/components/TailwindProbe";
 
 export default function Home() {
   return (
@@ -24,7 +25,9 @@ export default function Home() {
         <Contacto />
       </main>
       <Footer />
+
     </>
   );
 }
+
 
