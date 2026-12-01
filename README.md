@@ -166,6 +166,7 @@ Checks manuales en el HTML servido: anclas `#nosotros/#ofrecemos/#tecnologia/#co
 - Limpieza: eliminación del componente temporal `TailwindProbe`, BOMs aislados y del lockfile vacío de la raíz (warning de workspace root de Next.js).
 - **Deploy en Netlify** con `netlify.toml` (build `npm run build` → `out/`, Node 22.15) → sitio en línea: https://geamar.netlify.app/
 - Validación: ESLint 0/0 · `tsc --noEmit` limpio · `next build` exit 0 · assets y clases Tailwind verificados en producción (HTTP 200).
+- **Seguridad**: `next` 16.2.10 → **16.4.6** + fixes de dependencias transitivas (`cross-spawn`, `postcss`, `sharp`) → `npm audit` **0 vulnerabilities**.
 
 ### 2.0.0 — 2026-11-27
 - **Primera publicación** del clone completo en este repositorio.
