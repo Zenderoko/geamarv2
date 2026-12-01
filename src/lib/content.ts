@@ -184,5 +184,7 @@ export const CONTACT = {
   whatsapp: "56979799006",
   whatsappMessage:
     "Hola, quiero mas información sobre los servicios que ofrece Geamar",
+  /** Ciudad mostrada en la tarjeta de contacto */
+  location: "Dalcahue, Chile",
 };
 
