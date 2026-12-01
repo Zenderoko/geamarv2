@@ -3,7 +3,8 @@
 **Clone oficial de [www.geamar.cl](https://www.geamar.cl)** — sitio corporativo de **Geamar SpA** (consultoría, logística y transporte marítimo–portuario, acuícola y portuario), reconstruido con un stack moderno y exportado como sitio **100 % estático**.
 
 > 📦 Repositorio: **https://github.com/Zenderoko/geamarv2**
-> 📅 Versión: **2.0.0** — 27 de noviembre de 2026
+> 🌐 Demo en vivo: **https://geamar.netlify.app/** (Netlify, deploy automático desde `main`)
+> 📅 Versión: **2.1.0** — 1 de diciembre de 2026
 
 ---
 
@@ -65,7 +66,7 @@ GeamarV2.0/
 │       ├── Sostenibilidad.tsx   # Banner "Conectamos" + timeline de plataforma
 │       ├── ParallaxBand.tsx     # Banda parallax entre Sostenibilidad y Clientes
 │       ├── Clientes.tsx         # Sección verde + carrusel de logos
-│       ├── Contacto.tsx         # Título + bloque de contacto
+│       ├── Contacto.tsx         # Tarjeta de presentación (foto + datos + CTA WhatsApp)
 │       ├── Footer.tsx           # Footer oscuro centrado y amigable
 │       ├── WhatsAppButton.tsx   # Widget estilo Joinchat (burbujas + wa.me)
 │       └── ScrollToTop.tsx      # Botón volver arriba
@@ -90,7 +91,7 @@ GeamarV2.0/
 | 6 | Tecnología y Sostenibilidad | `#tecnologia` | `Sostenibilidad` | Banner "Conectamos" verde, título 70px, caja con **degradado** `#379237→#FFF` y **timeline both-sided** de 3 ítems (línea roja `#d91b3e` al 40 %, flechas y tarjetas blancas alternadas) |
 | 7 | Banda parallax | — | `ParallaxBand` | Foto `motornueva2-scaled.jpg` con `background-attachment: fixed` en desktop |
 | 8 | Nuestros Clientes | `#Clientes` | `Clientes` | Sección verde `#17511c` con sombra, icono users, **carrusel de 6 logos** (autoplay 2 s, loop, pause en hover, 5/3/2 por vista) |
-| 9 | Contacto | `#contacto` | `Contacto` | Icono WhatsApp verde, título `#0C1406`, bloque de contacto (nombre, rol, correo, teléfono) |
+| 9 | Contacto | `#contacto` | `Contacto` | Icono WhatsApp verde, título `#0C1406` y **tarjeta de presentación**: foto de perfil circular, nombre, rol, correo, teléfono, ubicación (Dalcahue) y CTA WhatsApp |
 | 10 | Footer | — | `Footer` | `#212121`, borde `#d5ead8`, logo + menú **horizontal centrado** con hover verde y copyright |
 | 11 | Widgets | — | `WhatsAppButton`, `ScrollToTop` | Joinchat (burbujas a los 3 s + `wa.me/56979799006`) y botón volver arriba `#54B435` |
 
@@ -112,7 +113,6 @@ GeamarV2.0/
 
 **Tipografía:** Poppins — títulos de sección **70px desktop / 30px mobile**, peso 600; cuerpo 16px / line-height 1.65.
 
-**Anclas:** `scroll-margin-top: 90px` en todo elemento con `id` para compensar el header fijo.
 **Anclas:** `scroll-margin-top: 90px` en todo elemento con `id` para compensar el header fijo.
 
 ---
@@ -159,6 +159,13 @@ Checks manuales en el HTML servido: anclas `#nosotros/#ofrecemos/#tecnologia/#co
 ---
 
 ## Changelog
+
+### 2.1.0 — 2026-12-01
+- **Tarjeta de presentación** en la sección Contacto: foto de perfil (`perfil-avatar.jpg`, recorte cuadrado 800×800), nombre, rol, correo, teléfono y **Dalcahue, Chile** con iconos lucide + CTA de WhatsApp.
+- Refactor **Tailwind v4**: clases arbitrarias en px → escala de espaciado bare (`pt-18.75`, `max-w-300`, `min-h-80.5`…) en Hero, Nosotros, VisionMision y Header.
+- Limpieza: eliminación del componente temporal `TailwindProbe`, BOMs aislados y del lockfile vacío de la raíz (warning de workspace root de Next.js).
+- **Deploy en Netlify** con `netlify.toml` (build `npm run build` → `out/`, Node 22.15) → sitio en línea: https://geamar.netlify.app/
+- Validación: ESLint 0/0 · `tsc --noEmit` limpio · `next build` exit 0 · assets y clases Tailwind verificados en producción (HTTP 200).
 
 ### 2.0.0 — 2026-11-27
 - **Primera publicación** del clone completo en este repositorio.
