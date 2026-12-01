@@ -15,15 +15,15 @@ export default function Header() {
 
   return (
     <header className="site-header bg-white border-b border-[#d5ead8]">
-      <div className="max-w-[1200px] mx-auto px-5">
-        <div className="flex items-center justify-between min-h-[80px]">
+      <div className="max-w-300 mx-auto px-5">
+        <div className="flex items-center justify-between min-h-20">
           <a href="#" className="flex items-center shrink-0">
             <Image
               src="/images/logologo.png"
               alt="Geamar SpA"
               width={135}
               height={76}
-              className="w-[110px] sm:w-[135px] h-auto"
+              className="w-27.5 sm:w-33.75 h-auto"
               priority
             />
           </a>
@@ -41,7 +41,7 @@ export default function Header() {
             ))}
             <a
               href="#contacto"
-              className="inline-block border border-[#54b435] text-[#54b435] bg-transparent rounded-[40px] px-[30px] py-[15px] text-base font-medium leading-none transition-colors hover:text-white hover:bg-[#379237] hover:border-[#379237]"
+              className="inline-block border border-[#54b435] text-[#54b435] bg-transparent rounded-[40px] px-7.5 py-3.75 text-base font-medium leading-none transition-colors hover:text-white hover:bg-[#379237] hover:border-[#379237]"
             >
               Contacto
             </a>
@@ -75,7 +75,7 @@ export default function Header() {
             ))}
             <a
               href="#contacto"
-              className="mt-3 mb-2 text-center border border-[#54b435] text-[#54b435] rounded-[40px] px-[30px] py-[15px] font-medium hover:text-white hover:bg-[#379237] transition-colors"
+              className="mt-3 mb-2 text-center border border-[#54b435] text-[#54b435] rounded-[40px] px-7.5 py-3.75 font-medium hover:text-white hover:bg-[#379237] transition-colors"
               onClick={() => setIsOpen(false)}
             >
               Contacto

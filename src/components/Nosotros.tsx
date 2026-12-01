@@ -1,6 +1,6 @@
 export default function Nosotros() {
   return (
-    <section id="nosotros" className="relative overflow-hidden py-[50px] md:py-[100px]">
+    <section id="nosotros" className="relative overflow-hidden py-12.5 md:py-25">
       {/* Fondo fotográfico con efecto parallax (fixed en desktop) */}
       <div
         className="absolute inset-0 bg-cover bg-center md:bg-fixed"
@@ -10,13 +10,13 @@ export default function Nosotros() {
       {/* Overlay claro para mantener legibilidad del texto */}
       <div className="absolute inset-0 bg-white/80" aria-hidden="true" />
 
-      <div className="relative max-w-[1200px] mx-auto px-5">
+      <div className="relative max-w-300 mx-auto px-5">
         {/* Título */}
         <div className="flex flex-col items-center text-center mb-10">
-          <h2 className="text-[30px] md:text-[70px] font-semibold text-[#17511c] mb-[15px] leading-tight">
+          <h2 className="text-[30px] md:text-[70px] font-semibold text-[#17511c] mb-3.75 leading-tight">
             Nosotros
           </h2>
-          <div className="w-[50px] h-[5px] bg-[#379237] mb-[15px]" />
+          <div className="w-12.5 h-1.25 bg-[#379237] mb-3.75" />
         </div>
 
         {/* Fila: video (izquierda, row-reverse del original) + texto (derecha) */}
@@ -35,7 +35,7 @@ export default function Nosotros() {
             </p>
           </div>
 
-          <div className="flex-1 relative min-h-[260px] md:min-h-[320px] overflow-hidden">
+          <div className="flex-1 relative min-h-65 md:min-h-80 overflow-hidden">
             <video
               autoPlay
               loop

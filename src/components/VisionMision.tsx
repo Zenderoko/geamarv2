@@ -8,7 +8,7 @@ export default function VisionMision() {
       {/* Video full-width (min-height 600px desktop / 350px mobile) */}
       <div
         id="Vision-Mision"
-        className="relative w-full min-h-[350px] md:min-h-[600px] overflow-hidden"
+        className="relative w-full min-h-87.5 md:min-h-150 overflow-hidden"
       >
         <video
           autoPlay
@@ -22,11 +22,11 @@ export default function VisionMision() {
       </div>
 
       {/* Banner VISIÓN — bg #17511c, texto blanco, margin-bottom 100px (live) */}
-      <div className="mb-[100px] flex min-h-[322px] flex-col items-center justify-center gap-5 bg-[#17511c] px-4 py-6 text-center">
+      <div className="mb-25 flex min-h-80.5 flex-col items-center justify-center gap-5 bg-[#17511c] px-4 py-6 text-center">
         <h2 className="text-[32px] font-semibold leading-[1.4] text-white">
           VISIÓN
         </h2>
-        <h3 className="max-w-[900px] text-[19px] font-semibold leading-relaxed text-white">
+        <h3 className="max-w-225 text-[19px] font-semibold leading-relaxed text-white">
           Ser un referente en la gestión integrada para mejorar la
           operatividad, productividad y desarrollo de empresas a nivel
           nacional.&nbsp;
@@ -34,11 +34,11 @@ export default function VisionMision() {
       </div>
 
       {/* Banner MISIÓN — fondo transparente (blanco), texto #17511c (live) */}
-      <div className="flex min-h-[322px] flex-col items-center justify-center gap-5 px-4 py-6 text-center">
+      <div className="flex min-h-80.5 flex-col items-center justify-center gap-5 px-4 py-6 text-center">
         <h2 className="text-[32px] font-semibold leading-[1.4] text-[#17511c]">
           MISIÓN
         </h2>
-        <h3 className="max-w-[900px] text-[19px] font-semibold leading-relaxed text-[#17511c]">
+        <h3 className="max-w-225 text-[19px] font-semibold leading-relaxed text-[#17511c]">
           Entregar servicios empresas nacionales en el ámbito terrestre,
           marítimo, acuícola y portuario, bajo un modelo de gestión integrado
           para mejorar la operatividad, productividad y desarrollo de
